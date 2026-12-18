@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Privacidad · Preyel</title>
+<style>
+:root{--bg:#f3f2f7;--card:#fff;--ink:#17161d;--muted:#5d5b6b;--line:#e1dfea;--accent:#4b3fc4;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#121118;--card:#1c1b24;--ink:#ecebf3;--muted:#a5a3b5;--line:#302e3c;--accent:#8f84ff;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:760px;margin:0 auto;padding-block:24px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+h1{font-size:1.7rem;line-height:1.2;margin:0 0 8px;text-wrap:balance}
+h2{font-size:1.1rem;margin:24px 0 6px}
+p,li{max-width:68ch}
+.muted{color:var(--muted)}
+a{color:var(--accent)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+.wrap{overflow-x:auto}
+</style>
+</head>
+<body>
+<main>
+<div class="card">
+<p><a href="./">← Volver al juego</a></p>
+<h1>Privacidad del juego «Preyel»</h1>
+<p class="muted">Información básica sobre protección de datos (art. 13 del Reglamento General de Protección de Datos, RGPD).</p>
+
+<h2>En resumen</h2>
+<ul>
+  <li>No hace falta cuenta ni registro. Solo pedimos un <strong>apodo inventado</strong>: no escribas tu nombre, apellidos ni otros datos personales.</li>
+  <li><strong>No se guarda nada</strong>: ni apodos, ni respuestas, ni puntuaciones. Todo desaparece al terminar la partida.</li>
+  <li>No hay cookies, publicidad, estadísticas de uso ni perfiles.</li>
+</ul>
+
+<h2>¿Quién es responsable?</h2>
+<p>El centro educativo en el que el profesorado utiliza esta actividad en clase. Puedes ejercer tus derechos o hacer consultas a través del centro y de su Delegado o Delegada de Protección de Datos.</p>
+
+<h2>¿Para qué se usan los datos?</h2>
+<p>Solo para que funcione la partida en clase: mostrar tu apodo en la pantalla, recoger tus respuestas y calcular la puntuación y la clasificación.</p>
+<p><strong>Base jurídica:</strong> el ejercicio de la función educativa (art. 6.1.e RGPD y disposición adicional 23.ª de la Ley Orgánica 2/2006, de Educación).</p>
+
+<h2>¿Qué datos intervienen y durante cuánto tiempo?</h2>
+<div class="wrap"><table>
+<tr><th>Dato</th><th>Dónde está</th><th>Cuánto dura</th></tr>
+<tr><td>Apodo, respuestas y puntos</td><td>Solo en la memoria del navegador del profesor/a durante la partida</td><td>Se borran al cerrar o recargar esa pestaña</td></tr>
+<tr><td>Identificador aleatorio y apodo (para reconectar si se corta la conexión)</td><td>En tu navegador (<em>sessionStorage</em>), no es una cookie</td><td>Se borran al cerrar la pestaña</td></tr>
+<tr><td>Dirección IP y datos técnicos de conexión</td><td>Los servicios que alojan la página y transmiten los mensajes (ver abajo)</td><td>Según sus registros técnicos, durante un periodo breve</td></tr>
+</table></div>
+<p>El almacenamiento en tu navegador es estrictamente necesario para el servicio que solicitas, por lo que no requiere consentimiento (art. 22.2 de la Ley 34/2002, LSSI).</p>
+
+<h2>Proveedores técnicos</h2>
+<ul>
+  <li><strong>GitHub Pages</strong> (GitHub, Inc., EE. UU.): aloja esta página web. <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer">Declaración de privacidad de GitHub</a>.</li>
+  <li><strong>Supabase</strong> (Supabase, Inc.): transmite en tiempo real los mensajes de la partida entre los móviles y el ordenador del profesor/a. Los mensajes no se almacenan. <a href="https://supabase.com/privacy" rel="noopener noreferrer">Política de privacidad de Supabase</a>.</li>
+</ul>
+<p>No se usa ningún otro servicio externo: ni tipografías, ni librerías, ni estadísticas cargadas desde terceros. Las librerías (Supabase, QR y el lector de PDF pdf.js) van alojadas en la propia web.</p>
+
+<h2>Tus derechos</h2>
+<p>Puedes ejercer los derechos de acceso, rectificación, supresión, oposición y limitación a través del centro educativo. Como no se conserva ningún dato después de la partida, normalmente no habrá datos que consultar. Si crees que no se han respetado tus derechos, puedes reclamar ante la <a href="https://www.aepd.es" rel="noopener noreferrer">Agencia Española de Protección de Datos</a>.</p>
+
+<h2>Sobre el contenido</h2>
+<p>Es una actividad didáctica de Economía. Las preguntas las prepara el profesor/a en un PDF que se lee en su propio ordenador: el PDF no se sube a ningún servidor. Durante la partida solo viajan el texto de cada pregunta y sus respuestas.</p>
+</div>
+</main>
+</body>
+</html>
