@@ -4,7 +4,7 @@ Juego tipo concurso en directo para clase. Las preguntas salen de **PDFs que pre
 
 - **El alumnado no necesita ninguna cuenta**: entra con el PIN (o el código QR) y un apodo inventado.
 - **25 segundos por pregunta**. Se puntúa de 500 a 1000 según la rapidez, con un bonus por racha de aciertos.
-- Después de cada pregunta: reparto de votos, respuesta correcta, clasificación (top 5) y, al final, el podio.
+- Después de cada pregunta: reparto de votos, respuesta correcta, clasificación (top 5) y, al final, el podio (verde el 1º, azul el 2º y marrón el 3º) con la clasificación completa del 4º puesto hacia abajo a su derecha.
 - De 2 a 4 respuestas por pregunta.
 
 Está construido sobre la misma base que «¿Quién lo propone?».
