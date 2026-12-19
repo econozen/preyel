@@ -1,4 +1,4 @@
-# Preyel · Juego de preguntas de Economía en directo
+# Preyel · Juego de preguntas en directo
 
 Juego tipo concurso en directo para clase. Las preguntas salen de **PDFs que prepara el profesor/a**: en cada pregunta, la respuesta correcta va en **negrita**.
 
