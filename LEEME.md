@@ -42,6 +42,8 @@ Si una pregunta no tiene exactamente una respuesta en negrita, o tiene más de 4
 5. **Alumnado:** escanea el QR o entra en `https://econozen.github.io/preyel/` y escribe el PIN. En el móvil ven las respuestas; la pregunta se lee en la pantalla grande.
 6. Pulsa **Empezar** cuando estén todos. Cada pregunta se cierra sola a los 25 s o cuando ha respondido todo el mundo.
 
+**Música:** mientras está abierta una pregunta suena una música de fondo en el ordenador del profesor/a (en los móviles no suena), y se acelera en los últimos 5 segundos. Se activa o desactiva con el botón **🔊 Música** de arriba o con la tecla **M**; el navegador recuerda la elección. La música se genera en el propio navegador (Web Audio API) con una melodía original: no hay archivos de audio ni música con derechos de autor.
+
 **No cierres ni recargues la pestaña del profesor** durante la partida: la partida terminaría.
 
 ## Cómo funciona por dentro
