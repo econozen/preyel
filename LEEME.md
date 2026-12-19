@@ -48,9 +48,9 @@ Si una pregunta no tiene exactamente una respuesta en negrita, o tiene más de 4
 
 ## Cómo funciona por dentro
 
-El ordenador del profesor dirige la partida. Los móviles y el ordenador se comunican por un canal en tiempo real de **Supabase**. Se reutiliza el proyecto gratuito `quien-lo-propone` de la cuenta econozen, con canales propios de Preyel, así que las partidas de los dos juegos no se mezclan.
+El ordenador del profesor dirige la partida. Los móviles y el ordenador se comunican por un canal en tiempo real de **Supabase**. Se reutiliza el proyecto gratuito `econozen-juegos` de la cuenta de Supabase (organización `econozen`, región UE Frankfurt), con canales propios de Preyel, así que las partidas de los dos juegos no se mezclan.
 
-- **Pausa por inactividad:** el plan gratuito de Supabase pausa el proyecto tras una semana sin uso. Antes de la clase entra en supabase.com → proyecto `quien-lo-propone` y, si aparece pausado, pulsa **Restore project** (tarda un par de minutos). Si al crear la partida sale «No se pudo crear la partida (network)», casi seguro es esto.
+- **Pausa por inactividad:** el plan gratuito de Supabase pausa el proyecto tras una semana sin uso. Antes de la clase entra en supabase.com → proyecto `econozen-juegos` y, si aparece pausado, pulsa **Restore project** (tarda un par de minutos). Si al crear la partida sale «No se pudo crear la partida (network)», casi seguro es esto.
 - El lector de PDF es **pdf.js** (Mozilla, versión 3.11, licencia Apache 2.0 en `pdfjs-LICENSE.txt`). Funciona con la ejecución de código del PDF desactivada.
 
 ## Privacidad y protección de datos
