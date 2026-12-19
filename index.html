@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Preyel · Juego de preguntas de Economía</title>
 <meta name="description" content="Preyel: juego de preguntas en directo para la clase de Economía.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; worker-src 'self'; connect-src 'self' https://iueabmzpvxrptcoqyirp.supabase.co wss://iueabmzpvxrptcoqyirp.supabase.co; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; worker-src 'self'; connect-src 'self' https://yqizbzblgbvgqnqbiepl.supabase.co wss://yqizbzblgbvgqnqbiepl.supabase.co; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <script src="supabase.min.js"></script>
 <script>
-/* Configuración de Supabase: se reutiliza el proyecto gratuito `quien-lo-propone`.
+/* Configuración de Supabase: se usa el proyecto gratuito `econozen-juegos` (UE, Frankfurt).
    Las partidas de Preyel usan canales con otro prefijo, así que no se mezclan. */
-const SUPA_URL = "https://iueabmzpvxrptcoqyirp.supabase.co";
-const SUPA_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Iml1ZWFibXpwdnhycHRjb3F5aXJwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTUwODgyMDYsImV4cCI6MjExMDY2NDIwNn0.SDFekcPZclMXiYnG6CrHxCyeZTUfc3oT6iKzIDaMwpw";
+const SUPA_URL = "https://yqizbzblgbvgqnqbiepl.supabase.co";
+const SUPA_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlxaXpiemJsZ2J2Z3FucWJpZXBsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc2OTUxMjIsImV4cCI6MjExMzI3MTEyMn0.BgBVx7S4O8iZdkGJHlTHAxm_mR5JlkmYiI9ACt5G7VM";
 
 /* Pequeño adaptador con la misma forma que PeerJS, pero los mensajes viajan
    por un canal de Supabase Realtime (broadcast + presence). Un canal por partida. */
